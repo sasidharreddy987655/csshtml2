@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic HTML5 with Bootstrap</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Header -->
+    <header class="bg-primary text-white text-center py-4">
+        <h1>My Website</h1>
+        <p class="mb-0">Learning Semantic HTML5 Layout</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Home</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="navbarNav" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-4">
+        <div class="row">
+            <!-- Main Section -->
+            <section class="col-md-8">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h2 class="card-title">About This Page</h2>
+                        <p class="card-text">
+                            This is a demonstration of a semantic HTML5 layout using header, nav, main, section, article, aside, and footer tags.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Article -->
+                <article class="card">
+                    <div class="card-body">
+                        <h2 class="card-title">Latest News</h2>
+                        <p class="card-text">
+                            HTML5 introduces new semantic tags to give meaning to your page structure. These tags help both developers and search engines understand the content better.
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Aside -->
+            <aside class="col-md-4">
+                <div class="card">
+                    <div class="card-body bg-light">
+                        <h3 class="card-title">Sidebar Info</h3>
+                        <p class="card-text">Related links and ads can be placed here.</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2025 My Website. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
